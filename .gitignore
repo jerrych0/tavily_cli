@@ -1,0 +1,4 @@
+/target
+**/*.rs.bk
+tavily_api.key
+Cargo.lock
